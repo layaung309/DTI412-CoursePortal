@@ -38,7 +38,8 @@ INSTALLED_APPS = [
     'django.contrib.messages',
     'django.contrib.staticfiles',
     #Registered Local Applications
-    'catalog.apps.CatalogConfig'
+    'catalog.apps.CatalogConfig',
+    'core',
 ]
 
 MIDDLEWARE = [
